@@ -1,0 +1,49 @@
+# Main component CMakeLists.txt
+idf_component_register(
+    SRCS
+        "main.cpp"
+        "display.c"
+        "esp32_s3_szp.c"
+        "buddy.cpp"
+        "character.cpp"
+        "ble_bridge.c"
+        "data.c"
+        "stats.c"
+        "buttons.c"
+        # Buddy species files
+        "buddies/blob.cpp"
+        "buddies/axolotl.cpp"
+        "buddies/cactus.cpp"
+        "buddies/capybara.cpp"
+        "buddies/cat.cpp"
+        "buddies/chonk.cpp"
+        "buddies/dragon.cpp"
+        "buddies/duck.cpp"
+        "buddies/ghost.cpp"
+        "buddies/goose.cpp"
+        "buddies/mushroom.cpp"
+        "buddies/octopus.cpp"
+        "buddies/owl.cpp"
+        "buddies/penguin.cpp"
+        "buddies/rabbit.cpp"
+        "buddies/robot.cpp"
+        "buddies/snail.cpp"
+        "buddies/turtle.cpp"
+    INCLUDE_DIRS
+        "."
+        "buddies"
+    REQUIRES
+        driver
+        esp_lcd
+        esp_psram
+        fatfs
+        spiffs
+        nvs_flash
+        bt
+        esp_timer
+)
+
+# Extra component dirs for managed components
+set(EXTRA_COMPONENT_DIRS
+    ${CMAKE_CURRENT_SOURCE_DIR}/../components
+)

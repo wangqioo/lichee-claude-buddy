@@ -1,0 +1,13 @@
+## IDF Component Manager Manifest
+dependencies:
+  arduinojson:
+    version: "^7.0.0"
+  espressif/esp_lcd: 
+    version: "*"
+  espressif/esp_lcd_touch_ft5x06:
+    version: "*"
+  espressif/esp_codec_dev:
+    version: "^1.0.0"
+  bitbank2/AnimatedGIF:
+    version: "^2.1.1"
+    git: https://github.com/bitbank2/AnimatedGIF.git
